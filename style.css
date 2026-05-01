@@ -1,0 +1,89 @@
+/* ПЛАВНАЯ НАВИГАЦИЯ */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Impact', 'Arial Black', sans-serif;
+    background-color: #000;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 50px;
+    background: #000;
+    border-bottom: 3px solid #ffcc00;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-container { display: flex; align-items: center; }
+.main-logo { height: 60px; margin-right: 15px; }
+.logo-text { font-weight: bold; font-size: 26px; color: #ffcc00; }
+.logo-text span { color: white; }
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    text-transform: uppercase;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover { color: #ffcc00; }
+
+.hero {
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                url('https://unsplash.com');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+
+h1 { font-size: 65px; color: #ffcc00; margin-bottom: 20px; }
+
+.btn-main, .btn-buy, .btn-send {
+    background-color: #ffcc00;
+    color: black;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    border-radius: 5px;
+}
+
+.btn-main { padding: 20px 50px; font-size: 22px; }
+.btn-main:hover { background-color: white; transform: scale(1.05); }
+
+/* УСЛУГИ */
+.services { padding: 80px 20px; text-align: center; }
+.services h2 { color: #ffcc00; font-size: 40px; }
+.services-grid { display: flex; justify-content: center; gap: 20px; margin-top: 30px; }
+.service-card { background: #111; border: 2px solid #ffcc00; padding: 30px; width: 250px; border-radius: 15px; }
+
+/* ЦЕНЫ */
+.pricing { padding: 80px 20px; background-color: #050505; text-align: center; }
+.price-grid { display: flex; justify-content: center; gap: 40px; margin-top: 40px; }
+.price-card { background: black; border: 2px solid #ffcc00; padding: 40px; width: 250px; border-radius: 20px; }
+.price-card.featured { transform: scale(1.1); background: #ffcc00; color: black; }
+.cost { font-size: 40px; margin: 20px 0; font-weight: bold; }
+.btn-buy { padding: 12px 35px; font-size: 16px; }
+.price-card.featured .btn-buy { background: black; color: #ffcc00; }
+
+/* ФОРМА */
+.contact-form { padding: 80px 20px; background: #000; text-align: center; border-top: 1px solid #ffcc00; }
+.form-container { display: flex; flex-direction: column; max-width: 400px; margin: 0 auto; gap: 15px; }
+.form-container input { padding: 15px; border-radius: 5px; border: 1px solid #ffcc00; background: #111; color: white; }
+
+footer { padding: 40px; text-align: center; border-top: 1px solid #333; }

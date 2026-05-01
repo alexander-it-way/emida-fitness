@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>EMIDA Fitness Studio | Твоя сила</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ШАПКА И МЕНЮ -->
+    <header>
+        <div class="logo-container">
+            <img src="logo.png.png" alt="EMIDA LOGO" class="main-logo">
+            <div class="logo-text">EMIDA <span>FITNESS</span></div>
+        </div>
+        <nav>
+            <a href="#">Главная</a>
+            <a href="#services">Тренировки</a>
+            <a href="#pricing">Абонементы</a>
+            <a href="#contact">Контакты</a>
+        </nav>
+    </header>
+
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero">
+        <h1>СТАНЬ ЛУЧШЕЙ ВЕРСИЕЙ СЕБЯ</h1>
+        <p>Профессиональное оборудование и опытные тренеры в EMIDA STUDIO</p>
+        <button class="btn-main" onclick="location.href='#contact'">ПОЛУЧИТЬ ТРЕНИРОВКУ</button>
+    </section>
+
+    <!-- БЛОК УСЛУГ (с ID для навигации) -->
+    <section id="services" class="services">
+        <h2>НАШИ УСЛУГИ</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>ТРЕНАЖЕРНЫЙ ЗАЛ</h3>
+                <p>Современное железо для твоих рекордов.</p>
+            </div>
+            <div class="service-card">
+                <h3>ГРУППОВЫЕ ЗАНЯТИЯ</h3>
+                <p>Заряжайся энергией в команде.</p>
+            </div>
+            <div class="service-card">
+                <h3>ПЕРСОНАЛЬНЫЙ ТРЕНЕР</h3>
+                <p>Индивидуальный план результата.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЦЕНЫ (с ID для навигации) -->
+    <section id="pricing" class="pricing">
+        <h2>СТОИМОСТЬ АБОНЕМЕНТОВ</h2>
+        <div class="price-grid">
+            <div class="price-card">
+                <h3>РАЗОВЫЙ</h3>
+                <div class="cost">20 PLN</div>
+                <p>1 тренировка</p>
+                <button class="btn-buy" onclick="location.href='#contact'">КУПИТЬ</button>
+            </div>
+            <div class="price-card featured">
+                <h3>БЕЗЛИМИТ</h3>
+                <div class="cost">150 PLN</div>
+                <p>Месяц тренировок</p>
+                <button class="btn-buy" onclick="location.href='#contact'">КУПИТЬ</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ФОРМА ЗАПИСИ (с ID для навигации) -->
+    <section id="contact" class="contact-form">
+        <h2>ЗАПИСАТЬСЯ НА ТРЕНИРОВКУ</h2>
+        <div class="form-container">
+            <input type="text" placeholder="Твое имя" id="clientName">
+            <input type="tel" placeholder="Твой телефон" id="clientPhone">
+            <button class="btn-send" onclick="sendOrder()">ОТПРАВИТЬ ЗАЯВКУ</button>
+        </div>
+    </section>
+
+    <!-- ПОДВАЛ -->
+    <footer>
+        <div class="footer-content">
+            <p>Адрес: Польша, г. Вроцлав, ул. Спортивная 10</p>
+            <p>Телефон: +48 123 456 789</p>
+            <p style="margin-top: 20px; font-size: 12px; color: #555;">&copy; 2026 EMIDA FITNESS. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- ЛОГИКА КНОПКИ -->
+    <script>
+        function sendOrder() {
+            let name = document.getElementById('clientName').value;
+            if(name === "") {
+                alert("Пожалуйста, введите имя!");
+            } else {
+                alert("Спасибо, " + name + "! Заявка принята. Тренер скоро позвонит!");
+            }
+        }
+    </script>
+
+</body>
+</html>
